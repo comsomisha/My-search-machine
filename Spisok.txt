@@ -48,8 +48,6 @@ https://litrussia.su/
 Газета "Литературная Россия"
 http://ping-admin.ru/
 Проверка доступности сайтов по всему миру
-http://rabkor.ru/
-Интернет-издание левого толка
 https://www.culture.ru/
 Портал культурного наследия
 http://5-sov.ru/
@@ -86,7 +84,7 @@ https://syg.ma/@kostya-koryagin/piringhovoie-proizvodstvo-i-biednost-sietiei
 https://syg.ma/@sygma/vienchurnyi-kommunizm
 Телекоммунистический манифест
 ---
-Закрыто/архив:
+Закрыто:
 http://www.chaskor.ru/
 Издание с лицензией Creative Commons
 https://echo.msk.ru/programs/tv/
